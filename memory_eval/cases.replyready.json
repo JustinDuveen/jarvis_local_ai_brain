@@ -1,0 +1,362 @@
+[
+  {
+    "id": "positioning_sales_concierge",
+    "query": "What is ReplyReady positioned as?",
+    "expected_keys": ["replyready.product.positioning"],
+    "mode": "hybrid",
+    "classes": ["product_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["positioning"]
+  },
+  {
+    "id": "positioning_not_chatbot",
+    "query": "Is ReplyReady a generic chatbot or a sales concierge?",
+    "expected_keys": ["replyready.product.positioning"],
+    "mode": "semantic",
+    "classes": ["product_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["semantic", "positioning"]
+  },
+  {
+    "id": "website_and_meta_channels",
+    "query": "Which channels does ReplyReady support across website and Meta?",
+    "expected_keys": ["replyready.product.channels"],
+    "mode": "hybrid",
+    "classes": ["product_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["channels"]
+  },
+  {
+    "id": "shared_brain_architecture",
+    "query": "What memory should I use for shared brain architecture across web chat and Instagram DMs?",
+    "expected_keys": ["replyready.product.channels"],
+    "mode": "semantic",
+    "classes": ["product_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["semantic", "architecture"]
+  },
+  {
+    "id": "features_booking_handoff",
+    "query": "What features include Cal.com handoff, qualification and guarded replies?",
+    "expected_keys": ["replyready.product.features"],
+    "mode": "hybrid",
+    "classes": ["product_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["features"]
+  },
+  {
+    "id": "brochures_images_observability",
+    "query": "Where is brochure delivery, image sharing and backend observability stored?",
+    "expected_keys": ["replyready.product.features"],
+    "mode": "semantic",
+    "classes": ["product_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["semantic", "features"]
+  },
+  {
+    "id": "workflow_comment_to_booking",
+    "query": "How does ReplyReady move from social comment or DM to qualification and booking?",
+    "expected_keys": ["replyready.product.workflow"],
+    "mode": "hybrid",
+    "classes": ["product_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["workflow"]
+  },
+  {
+    "id": "intent_qualification_loop",
+    "query": "Which fact explains intent detection, question loops and Cal.com booking?",
+    "expected_keys": ["replyready.product.workflow"],
+    "mode": "semantic",
+    "classes": ["product_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["semantic", "workflow"]
+  },
+  {
+    "id": "premium_target_markets",
+    "query": "What non-clinic markets are strongest for premium high-value enquiries?",
+    "expected_keys": ["replyready.target_markets"],
+    "mode": "hybrid",
+    "classes": ["business_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["icp"]
+  },
+  {
+    "id": "wedding_luxury_high_ticket",
+    "query": "Wedding venues, luxury tours and bespoke product brands belong to which ReplyReady target market memory?",
+    "expected_keys": ["replyready.target_markets"],
+    "mode": "lexical",
+    "classes": ["business_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["lexical", "icp"]
+  },
+  {
+    "id": "virtualaiworkforce_parent",
+    "query": "What company or brand is ReplyReady under?",
+    "expected_keys": ["replyready.company.parent"],
+    "mode": "hybrid",
+    "classes": ["business_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["company"]
+  },
+  {
+    "id": "virtualaiworkforce_site",
+    "query": "Which memory says ReplyReady is presented on virtualaiworkforce.com?",
+    "expected_keys": ["replyready.company.parent"],
+    "mode": "lexical",
+    "classes": ["business_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["lexical", "company"]
+  },
+  {
+    "id": "privacy_message_retention",
+    "query": "Does ReplyReady store raw Instagram and Facebook client messages?",
+    "expected_keys": ["replyready_privacy_and_message_retention"],
+    "mode": "hybrid",
+    "classes": ["business_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["privacy"]
+  },
+  {
+    "id": "metadata_only_reporting",
+    "query": "What fact covers metadata-only analytics without storing sensitive patient dialogue?",
+    "expected_keys": ["replyready_privacy_and_message_retention"],
+    "mode": "semantic",
+    "classes": ["business_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["semantic", "privacy"]
+  },
+  {
+    "id": "primary_icp_multi_location_aesthetics",
+    "query": "What is the primary ICP for ReplyReady aesthetic clinics?",
+    "expected_keys": ["replyready.gtm.primary_icp"],
+    "mode": "hybrid",
+    "classes": ["business_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["icp"]
+  },
+  {
+    "id": "regional_three_to_ten_locations",
+    "query": "Which memory says to target regional multi-location clinic groups with 3 to 10 locations?",
+    "expected_keys": ["replyready.gtm.primary_icp"],
+    "mode": "lexical",
+    "classes": ["business_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["lexical", "icp"]
+  },
+  {
+    "id": "patient_coordinator_hiring_signal",
+    "query": "Is patient coordinator hiring a buying intent signal?",
+    "expected_keys": ["replyready.gtm.buying_intent_signal.patient_coordination_hiring"],
+    "mode": "hybrid",
+    "classes": ["business_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["buying_intent"]
+  },
+  {
+    "id": "front_desk_inside_sales_signal",
+    "query": "Which fact links front desk, inside sales and booking coordinator roles to ReplyReady buying intent?",
+    "expected_keys": ["replyready.gtm.buying_intent_signal.patient_coordination_hiring"],
+    "mode": "lexical",
+    "classes": ["business_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["lexical", "buying_intent"]
+  },
+  {
+    "id": "geo_strategy_campaign_filter",
+    "query": "Should geography be the ICP or only a campaign filter?",
+    "expected_keys": ["replyready.gtm.geo_strategy"],
+    "mode": "hybrid",
+    "classes": ["business_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["geo"]
+  },
+  {
+    "id": "texas_colorado_tennessee_markets",
+    "query": "Where are Texas, Colorado, Tennessee, North Carolina and Ohio mentioned for outbound market selection?",
+    "expected_keys": ["replyready.gtm.geo_strategy"],
+    "mode": "lexical",
+    "classes": ["business_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["lexical", "geo"]
+  },
+  {
+    "id": "public_pricing_page",
+    "query": "What are ReplyReady public pricing tiers and setup fees?",
+    "expected_keys": ["replyready.pricing.public_page"],
+    "mode": "hybrid",
+    "classes": ["pricing_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["pricing"]
+  },
+  {
+    "id": "starter_growth_enterprise_prices",
+    "query": "Starter 997, Growth 1997, Enterprise custom pricing",
+    "expected_keys": ["replyready.pricing.public_page"],
+    "mode": "lexical",
+    "classes": ["pricing_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["lexical", "pricing"]
+  },
+  {
+    "id": "sqlite_memory_db_path",
+    "query": "Where is the ReplyReady SQLite memory database stored?",
+    "expected_keys": ["replyready.memory.sqlite_db_path"],
+    "mode": "hybrid",
+    "classes": ["technical_decision"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["technical"]
+  },
+  {
+    "id": "memory_location_file_path",
+    "query": "Find the memory path replyready-memory.db",
+    "expected_keys": ["replyready.memory.sqlite_db_path"],
+    "mode": "lexical",
+    "classes": ["technical_decision"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["lexical", "technical"]
+  },
+  {
+    "id": "local_ingestor_preference",
+    "query": "What did we decide about a local document and code ingestor?",
+    "expected_keys": ["replyready.memory.local_document_code_ingestor.preference"],
+    "mode": "hybrid",
+    "classes": ["technical_decision"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["memory_architecture"]
+  },
+  {
+    "id": "ingestor_chunking_dedup_provenance",
+    "query": "Which memory covers parser structure, content hashes, provenance and boundary-aware chunking?",
+    "expected_keys": ["replyready.memory.local_document_code_ingestor.preference"],
+    "mode": "semantic",
+    "classes": ["technical_decision"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["semantic", "memory_architecture"]
+  },
+  {
+    "id": "no_raw_sql_ingestor",
+    "query": "Should the local ingestor write raw SQL directly into the memory database?",
+    "expected_keys": ["replyready.memory.local_ingestor.raw_sql_constraint"],
+    "mode": "hybrid",
+    "classes": ["workflow_rule"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["memory_write_policy"]
+  },
+  {
+    "id": "memory_write_interface_constraint",
+    "query": "Which rule says durable writes must route through the memory write interface?",
+    "expected_keys": ["replyready.memory.local_ingestor.raw_sql_constraint"],
+    "mode": "lexical",
+    "classes": ["workflow_rule"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["lexical", "memory_write_policy"]
+  },
+  {
+    "id": "writeback_loop",
+    "query": "What decision says validated decisions should persist back to SQLite on exit?",
+    "expected_keys": ["memory_write_back_loop"],
+    "mode": "hybrid",
+    "classes": ["technical_decision"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["engine_memory"]
+  },
+  {
+    "id": "engine_learns_across_sessions",
+    "query": "How does the engine learn from previous runs across sessions?",
+    "expected_keys": ["memory_write_back_loop"],
+    "mode": "semantic",
+    "classes": ["technical_decision"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["semantic", "engine_memory"]
+  },
+  {
+    "id": "semantic_conflict_detection",
+    "query": "How should the engine catch conflicting recommendations with different metric keys?",
+    "expected_keys": ["semantic_conflict_detection"],
+    "mode": "hybrid",
+    "classes": ["workflow_rule"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["conflict_resolution"]
+  },
+  {
+    "id": "recommendation_similarity_conflicts",
+    "query": "Which workflow rule mentions semantic similarity for recommendation strings?",
+    "expected_keys": ["semantic_conflict_detection"],
+    "mode": "lexical",
+    "classes": ["workflow_rule"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["lexical", "conflict_resolution"]
+  },
+  {
+    "id": "filter_product_facts",
+    "query": "Class-only product facts should return product positioning",
+    "expected_keys": ["replyready.product.positioning"],
+    "mode": "filter",
+    "classes": ["product_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["filter"]
+  },
+  {
+    "id": "filter_pricing_facts",
+    "query": "Class-only pricing facts should return public pricing",
+    "expected_keys": ["replyready.pricing.public_page"],
+    "mode": "filter",
+    "classes": ["pricing_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["filter"]
+  },
+  {
+    "id": "filter_technical_facts",
+    "query": "Class-only technical decisions should include the memory DB path",
+    "expected_keys": ["replyready.memory.sqlite_db_path"],
+    "mode": "filter",
+    "classes": ["technical_decision"],
+    "scopes": ["replyready", "global"],
+    "limit": 10,
+    "tags": ["filter"]
+  },
+  {
+    "id": "semantic_privacy_clinic_compliance",
+    "query": "patient privacy compliance for aesthetic clinic conversations",
+    "expected_keys": ["replyready_privacy_and_message_retention"],
+    "mode": "semantic",
+    "classes": ["business_fact"],
+    "scopes": ["replyready", "global"],
+    "limit": 5,
+    "tags": ["semantic", "privacy", "clinic"]
+  }
+]

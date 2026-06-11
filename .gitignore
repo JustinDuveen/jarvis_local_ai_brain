@@ -1,0 +1,7 @@
+.env
+*.env
+.venv/
+vendor_ai_deps/
+.model_cache/
+__pycache__/
+*.pyc
