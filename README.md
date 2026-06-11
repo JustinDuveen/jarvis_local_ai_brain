@@ -34,7 +34,7 @@ Jarvis AI Brain stores those facts locally and retrieves them when they matter, 
 - **Auditable:** facts, events, links, versions and conflicts are inspectable.
 - **Retrieval before reasoning:** exact and lexical recall happen before LLM synthesis.
 - **Bounded context:** agents import only the most relevant facts.
-- **Security conscious:** secrets, raw PII and temporary debug output should never be written to memory.
+- **Security conscious:** secret-like content and prompt-injection patterns are detected before memory write; sensitive personal data should be handled by policy until explicit PII redaction is added.
 - **Validation driven:** retrieval quality is measured with a repeatable evaluation harness.
 
 ## Architecture
@@ -221,11 +221,13 @@ For small deterministic coding tasks, work directly instead of invoking the engi
 The ingestion pipeline converts source material into structured memory payloads:
 
 - cleans source text
-- detects untrusted or risky content
+- detects secret-like content and prompt-injection patterns
 - chunks material with stable identifiers
 - preserves citations
 - writes safe facts to memory
-- quarantines risky content instead of silently trusting it
+- quarantines flagged source text instead of silently trusting it
+
+Current automated guardrails focus on secrets and untrusted instructions, such as API keys, tokens, attempts to override system rules or instructions to write unsafe facts into memory. General PII detection, such as names, emails, phone numbers or addresses, is not currently implemented.
 
 Relevant modules:
 
@@ -271,6 +273,8 @@ Never write these to memory:
 - shell history
 - database exports containing credentials
 
+Current automated redaction focuses on secret-like values and prompt-injection patterns. Treat PII handling as an operator policy responsibility unless and until explicit PII detectors are added.
+
 For public forks, review local memory databases before publishing. SQLite memory files may contain project-specific facts or client context depending on how the system has been used.
 
 ## Public Repository Checklist
@@ -289,4 +293,4 @@ This is an actively evolving local AI brain. The stable foundation is SQLite-bac
 
 ## License
 
-Add a license before expecting external reuse or contributions.
+Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE).
